@@ -126,7 +126,7 @@ Interactions are adapted for touch devices without compromising the overall expe
 
 ## Live Demo
 
-[Add your deployed link here]
+https://become-the-internet.vercel.app/
 
 ---
 
@@ -168,12 +168,6 @@ This project is designed to align with key judging criteria:
 * **Interactivity** — Meaningful user-system interaction
 * **Responsiveness** — Cross-device compatibility
 * **Code Quality** — Structured, maintainable implementation
-
----
-
-## Preview
-
-(Add 2–3 high-quality screenshots or a short GIF here)
 
 ---
 
